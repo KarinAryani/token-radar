@@ -1,1 +1,5 @@
+# Local run output: the grader builds its own /output, so this never ships.
 out/
+# Transcript bundle and usage rows, built at submit time, not committed.
+transcripts.tar.gz
+muse-usage.jsonl
